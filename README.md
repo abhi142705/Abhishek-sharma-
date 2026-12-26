@@ -1,37 +1,36 @@
-# Abhishek Sharma — Project Portfolio
+# Abhishek Sharma | Developer Portfolio
 
-Welcome! This repository is the index for my learning, development, and academic projects.
+BCA student exploring web development, JavaScript, software testing and practical problem-solving.
 
-## Projects
+## Featured project
 
-### 1. BLACKTRACE
-**Status:** Concept / development in progress  
-**Purpose:** A corruption and black-money awareness platform designed for students and citizens.
+### BLACKTRACE — Investigate. Understand. Verify. Protect.
 
-Planned modules:
-- RTI Learning Centre
-- Public Data Explorer
-- Investigation Game
-- Scam Alert Centre
-- Interactive 3D globe with an investigation-focused experience
+A multilingual, browser-based digital-awareness project for students and citizens. BLACKTRACE brings public corruption indicators, online-fraud awareness, RTI learning tools and interactive activities into one interface.
 
-**Planned stack:** PHP, MySQL, HTML, CSS, JavaScript, and 3D web technologies.
+**Highlights**
+- Country-level CPI 2025 indicators and Indian state-level data labelled in the app as NCRB 2024
+- Rule-based scam-message checker (not an AI service)
+- RTI learning and letter-making tools
+- Password-strength guidance and fraud-awareness activities
+- Canvas-based interactive globe
+- Eight interface languages: English, Hindi, Hinglish, Bengali, Marathi, Tamil, Telugu and Gujarati
 
-### 2. Nexora
-**Status:** Project listed; implementation details and source files to be added.
+**Built with:** HTML5, CSS3, Vanilla JavaScript, Canvas and localStorage.
 
-### 3. Abhishek — My First Portfolio
-**Status:** Portfolio project listed; source files to be added.
+**Project documentation:** [BLACKTRACE README](./BLACKTRACE/README.md)
 
-### 4. PhoneBoard
-**Status:** Personal dashboard project listed; source files to be added.
+> Current repository note: the BLACKTRACE project documentation is published here. The complete application source bundle is not yet committed to this repository, so a live demo is not available from this repo yet.
 
-## Repository status
+## Other projects
 
-This repository currently contains the portfolio index only. The original project source code, assets, screenshots, setup instructions, and live demo links have not yet been added. They will be committed as the corresponding project files become available.
+- **Nexora** — project details and source files will be added when available.
+- **My First Portfolio** — source files will be added when available.
+- **PhoneBoard** — source files will be added when available.
 
 ## About
-I am a BCA student building projects while learning software development and improving my practical skills.
+
+I am a BCA student learning by building projects and strengthening my skills in web technologies, JavaScript and software testing.
 
 ---
 *Maintained by Abhishek Sharma.*
